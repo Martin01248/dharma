@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yoga: Begriffsgeschichte &amp; Bedeutungs-Stammbaum</title>
+<style>
+  :root { --text-primary:#222; --text-secondary:#666; --surface-2:#fff; --border:#ddd; --border-strong:#bbb; --bg-neutral:#f1f1f1; }
+  @media (prefers-color-scheme: dark) { :root { --text-primary:#eee; --text-secondary:#aaa; --surface-2:#1e1e1e; --border:#444; --border-strong:#666; --bg-neutral:#2a2a2a; } }
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 720px; margin: 30px auto; padding: 0 16px; line-height: 1.6; color: var(--text-primary); background: var(--surface-2); }
+  h1 { font-weight: 500; font-size: 24px; margin-bottom: 4px; }
+  p.sub { color: var(--text-secondary); margin-top: 0; }
+  a { color: #7F77DD; }
+  .sr-only { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
+  #yd { position: sticky; bottom: 0; background: var(--surface-2); }
+</style>
+</head>
+<body>
+<p><a href="index.html">← Übersicht</a></p>
+<h1>Yoga: Begriffsgeschichte &amp; Bedeutungs-Stammbaum</h1>
+<p class="sub">Vom Ochsenjoch zum Yidam-Yoga. Klick auf einen Punkt für Details. Die Zeit läuft von oben nach unten, nicht maßstabsgetreu; frühe Daten sind Schätzungen der Fachleute.</p>
+<h2 class="sr-only">Bedeutungs-Stammbaum des Wortes Yoga von der Wurzel yewg bis zu drei heutigen Bedeutungen.</h2>
+<svg id="yt" width="100%" viewBox="0 0 680 1240"></svg>
+<div id="yd" style="margin-top:8px;padding:12px 14px;border:0.5px solid var(--border);border-radius:12px;min-height:64px">
+<div id="ydt" style="font-weight:500;color:var(--text-primary);font-size:15px">Punkt anklicken</div>
+<div id="ydd" style="color:var(--text-secondary);font-size:13px;margin-top:2px"></div>
+<div id="ydx" style="color:var(--text-primary);font-size:14px;line-height:1.6;margin-top:6px">Ein Punkt steht nur dort, wo sich die Bedeutung des Wortes ändert. Die farbige Zeile zeigt die jeweilige Bedeutung. Durchgezogen: Weitergabe des Wortes. Gestrichelt: Einfluss oder Vergleich.</div>
+</div>
+<script>
+const NS='http://www.w3.org/2000/svg',S=document.getElementById('yt');
+function el(t,a,p){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);(p||S).appendChild(e);return e}
+const C={r:'#5E5E5E',e:'#878787',w:'#D4537E',v:'#7F77DD',h:'#D85A30',b:'#1D9E75',j:'#BA7517'};
+const XE=30,XI=230,XH=390,XB=540;
+const N=[
+['e',XE,230,'Joch · iugum · zygón','„Joch, verbinden“','geerbt · Antike bis heute','Die europäischen Geschwister von yoga, kein Vorfahre: germanisch Joch/yoke, lateinisch iugum (dazu iungere „verbinden“, coniugium „Ehe“), griechisch zygón (dazu zeugma „Verbindung“). Hier bleibt das Wort beim Joch und bei übertragenen Bedeutungen des Verbindens. Dieser Ast endet hier: Das Wort „Yoga“ kommt später auf anderem Weg, als Lehnwort aus Indien.'],
+['v',XI,170,'Rigveda','„anschirren“','ca. 1500–1200 v. Chr.','Vedische Religion, die älteste Schicht der späteren hinduistischen Traditionen. yunákti „er schirrt an“: Der Gott Indra spannt seine Pferde vor den Wagen. yóga heißt Anschirren, auch „Aufbruch, Unternehmung“, gepaart mit kṣema „Ruhe danach“. In einem Hymnus (RV 5.81.1) „schirren die Dichter ihren Geist an“: schon ein geistiges Bild, aber noch keine Methode.'],
+['v',XI,330,'Katha-Upanishad','„Sinne zügeln“','ca. 5.–1. Jh. v. Chr.','Älteste Definition von Yoga: das feste Zügeln der Sinne (6.10–11). Dazu das Wagengleichnis (3.3–6): Das Selbst ist der Fahrgast, der Körper der Wagen, der Verstand der Lenker, der Geist die Zügel, die Sinne die Pferde. Hier wird aus dem Anschirren von Tieren das Anschirren des eigenen Geistes.'],
+['v',XI,390,'Mahābhārata & Gita','„Methode, Lebensweg“','ca. 2. Jh. v.–2. Jh. n. Chr.','Im großen Epos Mahābhārata steht Yoga (die Übung, die Methode) neben Sāṃkhya (die Erkenntnis). Die Bhagavad Gita, ein Teil davon und bis heute einer der wichtigsten Texte des Hinduismus, macht Yoga zu Lebenswegen: Karma (Handeln), Bhakti (Hingabe), Jnana (Erkenntnis). „Yoga ist Geschick im Handeln.“'],
+['v',XI,460,'Patanjali','„Geist zur Ruhe“','um 400 n. Chr.','„Yoga ist das Zur-Ruhe-Kommen der Bewegungen des Geistes.“ Acht Glieder, Körperhaltungen sind nur eines davon. Yoga wird eine der sechs klassischen Schulen hinduistischer Philosophie. Sūtra und Kommentar („Vyāsa“) bilden wohl ein gemeinsames Werk. Buddhistische Meditationslehre ist erkennbar eingeflossen.'],
+['v',XI,560,'Śaiva-Tantra','„Vereinigung“','ca. 7.–11. Jh.','Im Tantra des Shiva-Kults heißt Yoga Vereinigung mit dem Göttlichen, mit Mantra, Energiezentren und Kuṇḍalinī. Erst hier wird aus „zügeln“ ausdrücklich „vereinigen“. Die heute so beliebte Erklärung „Yoga = Einheit“ ist also jünger als die Grundbedeutung „anschirren“. Tauscht sich mit dem buddhistischen Tantra aus. Aus diesem Umfeld zweigt Hatha ab.'],
+['v',XI,860,'Vivekananda','„vier Wege“','1893 Chicago · Raja Yoga 1896','Ordnet Yoga neu als vier Wege: Karma, Bhakti, Jnana und Raja (Meditation). Das prägt das hinduistische Verständnis bis heute. Beim Weltparlament der Religionen in Chicago bringt er Yoga als Philosophie und Meditation in den Westen. Körperübungen wertet er noch ab.'],
+['j',XH,470,'Jainismus','„bindet Karma“','ca. 2.–5. Jh. n. Chr.','Im Jainismus bezeichnet yoga in der klassischen Lehre (Tattvārtha-Sūtra) die Tätigkeit von Körper, Rede und Geist, durch die Karma in die Seele einströmt. Ähnlich wie die buddhistische „Fessel“ also etwas, das zur Ruhe kommen soll. Später, etwa bei Haribhadra im 8. Jh., wird yoga auch im Jainismus zum Wort für den Weg zur Befreiung. Wie der Buddhismus wurzelt der Jainismus in den Asketen-Bewegungen um 500 v. Chr. (Mahavira).'],
+['h',XH,680,'Hatha-Texte','„Körper & Atem“','ca. 11.–15. Jh.','Yoga wird zur Technik mit Körper und Atem: Haltungen, Atemlenkung, Energieschlösser. Hauptsächlich aus dem shivaitischen Tantra (durchgezogen), getragen besonders von den Nath-Yogis. Frühester systematischer Text ist die Amṛtasiddhi (11. Jh.) aus tantrisch-buddhistischem Umfeld (gestrichelt: Einfluss), der Klassiker die Hatha Yoga Pradipika (15. Jh.).'],
+['h',XH,930,'Krishnamacharya & Schüler','„Haltung + Gymnastik“','1930er–1960er','In Mysore verbindet Krishnamacharya Hatha-Haltungen mit europäischer Gymnastik und indischen Kraftübungen (gestrichelt: westlicher Einfluss). Seine Schüler, darunter B. K. S. Iyengar („Licht auf Yoga“, 1966) und K. Pattabhi Jois, verbreiten dieses Haltungs-Yoga in Indien und weltweit.'],
+['b',XB,300,'Buddha (Pāli)','„Fessel · Anstrengung“','5. Jh. v. Chr. · aufgeschr. 1. Jh. v. Chr.','Dasselbe Wort, oft mit umgekehrter Wertung: Die vier yogas sind Fesseln, die an das Leiden binden (Sinnesgier, Werden-Wollen, Ansichten, Unwissenheit). yogakkhema, „Sicherheit vor den Fesseln“, steht für Nirvana. yoga heißt aber auch „Anstrengung, Übung“. Seinen Weg nannte der Buddha nicht Yoga. Die Praxis selbst kam aus Asketen-Bewegungen; ob sie eine eigene Quelle neben dem Veda waren, ist eine umstrittene These.'],
+['b',XB,580,'Vajrayāna (Indien)','„Buddha-Aspekt“','ca. 7.–11. Jh. · Sanskrit','Yoga als Verbindung mit einem Buddha-Aspekt, der für die eigene Buddha-Natur steht. Sanskrit devatā-yoga, wörtlich „Gottheiten-Yoga“: Das Wort deva/devatā ist hier aber kein Gott und hat nichts mit den Götterbereichen zu tun, die im Buddhismus einer der Daseinsbereiche im Kreislauf sind. Das Wort Yoga steckt auch im Namen der höchsten Tantras. Austausch mit dem Śaiva-Tantra; aus diesem Umfeld stammt die Amṛtasiddhi, der früheste Hatha-Text.'],
+['b',XB,650,'Milarepa (Tibet)','„naljor · Yidam“','ca. 1100 · Tibetisch','Tibetisch wird Yoga zu naljor (rnal ’byor), etwa „Verbindung mit dem natürlichen Zustand“. Ein Yogi ist jemand, der intensiv meditiert; Milarepa wird der große Yogi Tibets. Der Buddha-Aspekt, auf den man meditiert, heißt jetzt Yidam (yi dam, etwa „Verbindung des Geistes“): Wie auch immer er aussieht, er steht für den eigenen ursprünglichen, natürlichen Zustand, mit dem man sich verbindet. Die Sechs Yogas des Naropa gehören in dieses Umfeld. In Indien verfällt der Buddhismus um 1200, Tibet bewahrt die Lehren.'],
+['w',XE,800,'Lehnwort „Yoga“','„indische Lehre“','„Yogi“ 1610er · „Yog“ 1785','Das Wort kommt aus Indien in die europäischen Sprachen: „Yogi“ in Reiseberichten seit den 1610er-Jahren, „Yog“ in Wilkins’ Gita-Übersetzung 1785, „Yoga“ ab etwa 1820. Damit besitzt Europa das Wort zweimal: geerbt als „Joch“ und entlehnt als „Yoga“.'],
+['w',XE,1000,'Yoga-Boom','„Übung“','1960er bis heute','Gespeist von indischen Lehrern (Vivekananda, Yogananda, Sivananda-Schüler) und vom Haltungs-Yoga aus Mysore: Yoga wird im Westen vor allem zur Übung. Studios, Stile wie Vinyasa oder Yin, Apps.']
+];
+const H=[
+['w',XE,1110,'Heute: Westen','„Körper & Wohlbefinden“','Bewegung, Gesundheit','Vor allem ein Bewegungsprogramm aus Haltungen, Atem und Entspannung. In Deutschland verbinden nur 18 % Yoga mit Spiritualität (YouGov 2024). Das Spirituelle lebt als Unterströmung weiter.'],
+['v',XI,1110,'Heute: Hinduismus & Indien','„Weg & Gesundheit“','religiös und staatlich','Zwei Ebenen nebeneinander. Hinduistisch-religiös: ein Weg zur Befreiung (moksha), oft erklärt als „Einheit“, mit den vier Wegen Karma, Bhakti, Jnana und Raja. Staatlich und alltäglich, bewusst überreligiös dargestellt: eine Gesundheitspraxis, gefördert über den Weltyogatag (seit 2015) und als UNESCO-Kulturerbe (2016). Laut Pew (2019/20) praktizieren 35 % der Inder Yoga, 7 % täglich.'],
+['b',XB,1110,'Heute: Buddhismus','„Meditation“','Yidam- & Guru-Yoga','Yoga meint Meditation als Verbindung mit der Natur des Geistes, kein Sport: Yidam-Yoga (Meditation auf Buddha-Aspekte), Guru-Yoga und die Sechs Yogas. Im Theravada heißen Meditierende „Yogis“.']
+];
+el('rect',{x:12,y:1082,width:656,height:70,rx:10,fill:'var(--bg-neutral)'});
+[[430,'Jahr 0'],[775,'1800']].forEach(([y,t])=>{el('line',{x1:12,y1:y,x2:668,y2:y,stroke:'var(--border-strong)','stroke-width':'0.5','stroke-dasharray':'3 4'});const tx=el('text',{x:668,y:y-5,'text-anchor':'end',style:'font-size:11px;fill:var(--text-secondary)'});tx.textContent=t});
+const P=[
+['e','M340 70 C340 120 30 120 30 222',0],
+['v','M340 70 C340 120 230 110 230 162',0],
+['v','M230 178 L230 322 M230 338 L230 382 M230 398 L230 452 M230 468 L230 552 M230 568 L230 852 M230 868 L230 1102',0],
+['b','M230 255 C380 255 540 265 540 292',0],
+['j','M230 418 C300 418 390 425 390 462',0],
+['b','M540 308 L540 572 M540 588 L540 642 M540 658 L540 1102',0],
+['h','M230 575 C230 640 390 620 390 672',0],
+['h','M390 688 L390 922',0],
+['h','M390 938 C390 990 230 980 230 1012',0],
+['w','M230 760 C230 790 30 770 30 792',0],
+['w','M30 808 L30 992 M30 1008 L30 1102',0],
+['b','M540 444 C420 444 300 444 236 446',1],
+['b','M230 540 C380 530 480 545 534 576',1],
+['b','M534 584 C470 600 400 630 392 672',1],
+['w','M30 900 C150 900 300 925 383 930',1],
+['v','M224 862 C120 880 40 930 33 992',1],
+['h','M384 934 C300 975 150 960 31 992',1],
+['e','M162 289 L226 289',1]
+];
+P.forEach(([c,d,dash])=>el('path',{d,fill:'none',stroke:C[c],'stroke-width':dash?'1.3':'2.2','stroke-opacity':dash?'.8':'.55','stroke-dasharray':dash?'4 4':'none','stroke-linecap':'round'}));
+let sel=null;
+function mark(dot){if(sel)sel.setAttribute('r',sel._r);if(dot){dot._r=dot.getAttribute('r');dot.setAttribute('r',+dot._r+3)}sel=dot}
+function show(t,d,x,c,dot){mark(dot);document.getElementById('ydt').textContent=t;document.getElementById('ydd').textContent=d;document.getElementById('ydx').textContent=x;document.getElementById('yd').style.borderColor=C[c];}
+const rg=el('g',{style:'cursor:pointer'});
+const a=el('text',{x:340,y:20,'text-anchor':'middle',style:'font-size:13px;font-weight:500;fill:var(--text-primary)'},rg);a.textContent='Wurzel *yewg- „anschirren, verbinden“';
+const b=el('text',{x:340,y:37,'text-anchor':'middle',style:'font-size:11px;fill:var(--text-secondary)'},rg);b.textContent='rekonstruiert · ca. 4500–3000 v. Chr. (umstritten)';
+el('circle',{cx:340,cy:62,r:14,fill:'transparent'},rg);
+const rd=el('circle',{cx:340,cy:62,r:8,fill:'var(--surface-2)',stroke:C.r,'stroke-width':'1.5','stroke-dasharray':'2 2'},rg);
+rg.addEventListener('click',()=>show('Wurzel *yewg- (auch *Hyewg-)','rekonstruiert, nie schriftlich belegt','Im Alltag hieß das: „zwei Tiere zusammenspannen, damit sie gemeinsam arbeiten“. Ein Bauer legt zwei Ochsen ein Holzjoch über den Nacken, und gemeinsam ziehen sie Pflug oder Wagen. Daher hat das Wort von Anfang an zwei Seiten: das Anschirren, also Zügeln und Unter-Kontrolle-Bringen, und das Verbinden. Die heute beliebte Deutung „Yoga = Einheit“ ist eine spätere Lesart; die ältere ist „anschirren, zügeln“. Die Wurzel lebt in vielen Sprachzweigen fort (auch Slawisch, Baltisch, Hethitisch …); hier gezeigt sind nur Europa und Indien.','r',rd));
+const cg=el('g',{style:'cursor:pointer'});
+el('rect',{x:22,y:272,width:140,height:36,rx:6,fill:'var(--surface-2)',stroke:'var(--border-strong)','stroke-width':'0.5'},cg);
+const c1=el('text',{x:92,y:283,'text-anchor':'middle','dominant-baseline':'central',style:'font-size:12px;font-weight:500;fill:var(--text-primary)'},cg);c1.textContent='iungit ≈ yunákti';
+const c2=el('text',{x:92,y:298,'text-anchor':'middle','dominant-baseline':'central',style:'font-size:11px;fill:var(--text-secondary)'},cg);c2.textContent='„er schirrt an“';
+cg.addEventListener('click',()=>show('Latein iungit ≈ Sanskrit yunákti','Vergleich: fast gleiche Form, gleiche Bedeutung','Beide bedeuten „er schirrt an, er verbindet“. Fast dieselbe Form, Tausende Kilometer voneinander entfernt: ein deutlicher Beleg für die gemeinsame Wurzel. Aus Sanskrit yunákti wird später yóga abgeleitet.','e',null));
+const hg=el('g',{style:'cursor:pointer'});
+el('rect',{x:224,y:814,width:12,height:12,transform:'rotate(45 230 820)',fill:'var(--surface-2)',stroke:C.v,'stroke-width':'1.3'},hg);
+const h1=el('text',{x:242,y:816,'dominant-baseline':'central',style:'font-size:11px;font-style:italic;fill:var(--text-secondary)'},hg);h1.textContent='Begriff „Hinduismus“';
+const h2=el('text',{x:242,y:830,'dominant-baseline':'central',style:'font-size:11px;fill:var(--text-secondary)'},hg);h2.textContent='erst 19. Jh. üblich';
+el('rect',{x:220,y:806,width:160,height:32,fill:'transparent'},hg);
+hg.addEventListener('click',()=>show('Ein junger Begriff: „Hinduismus“','Sammelname, im 19. Jh. üblich geworden','Der violette Strang zeigt die Traditionen, die man heute unter „Hinduismus“ zusammenfasst. Der Begriff selbst ist jung: Er wurde erst im 19. Jahrhundert, in der Kolonialzeit, zum üblichen Sammelnamen. Für die Frühzeit spricht man von vedischer Religion; viele Hindus nennen ihre Tradition Sanātana Dharma („ewige Ordnung“). Gemeint ist kein einheitlicher Block, sondern ein Bündel von Strömungen wie Shivaismus, Vishnuismus und Shaktismus.','v',null));
+function node(n,big){const [c,x,y,t,m,d,tx]=n;const g=el('g',{style:'cursor:pointer'});
+ const t1=el('text',{x:x+12,y,'dominant-baseline':'central',style:`font-size:${big?13:12}px;font-weight:500;fill:var(--text-primary)`},g);t1.textContent=t;
+ const t2=el('text',{x:x+12,y:y+15,'dominant-baseline':'central',style:`font-size:12px;font-style:italic;fill:${C[c]}`},g);t2.textContent=m;
+ const t3=el('text',{x:x+12,y:y+30,'dominant-baseline':'central',style:'font-size:11px;fill:var(--text-secondary)'},g);t3.textContent=d;
+ el('circle',{cx:x,cy:y,r:14,fill:'transparent'},g);
+ const dot=el('circle',{cx:x,cy:y,r:big?8:6,fill:C[c],stroke:'var(--surface-2)','stroke-width':'1.5'},g);
+ g.addEventListener('click',()=>show(t,m+' · '+d,tx,c,dot));}
+N.forEach(n=>node(n,false));H.forEach(n=>node(n,true));
+const lg=[['e','Europa (geerbt: Joch)'],['v','Hinduistische Traditionen'],['b','Buddhismus'],['h','Hatha (shivaitisch-tantrisch)'],['j','Jainismus'],['w','Westen (entlehnt: Yoga)']];
+lg.forEach(([c,t],i)=>{const x=[20,250,460][i%3],y=1175+Math.floor(i/3)*20;el('circle',{cx:x,cy:y,r:5,fill:C[c]});const tx=el('text',{x:x+10,y,'dominant-baseline':'central',style:'font-size:12px;fill:var(--text-secondary)'});tx.textContent=t});
+el('line',{x1:20,y1:1218,x2:50,y2:1218,stroke:C.e,'stroke-width':'1.3','stroke-dasharray':'4 4'});
+const lt=el('text',{x:58,y:1218,'dominant-baseline':'central',style:'font-size:12px;fill:var(--text-secondary)'});lt.textContent='Einfluss / Vergleich';
+</script>
+</body>
+</html>
